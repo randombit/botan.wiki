@@ -19,13 +19,3 @@ To link your application against Botan, update the following of your Visual Stud
 * *VC++ Directories -> Include Directories*: Add path to Botan headers, e.g., `C:\Botan\include`
 * *VC++ Directories -> Library Directories*: Add path to botan-3.lib, e.g., `C:\Botan`
 * *Linker -> Input -> Additional Dependencies*: Add `botan-3.lib`
-
-SCons
--------
-
-Write me
-
-Autoconf
-----------
-
-Write me
