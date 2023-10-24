@@ -46,6 +46,10 @@ Open Source Software
 
 * [TCHead](https://github.com/hydranix/tchead) is a utility for analyzing TrueCrypt volume headers.
 
+* [CoreCtrl](https://gitlab.com/corectrl/corectrl) is a utility to manage your hardware resources using application profiles.
+
+* [QOwnNotes](https://www.qownnotes.org/) is a plain-text file markdown note-taking application with Nextcloud / ownCloud integration and support for notes encryption.
+
 Commercial Users
 --------------------------------------
 
