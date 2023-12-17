@@ -50,6 +50,8 @@ Open Source Software
 
 * [QOwnNotes](https://www.qownnotes.org/) is a plain-text file markdown note-taking application with Nextcloud / ownCloud integration and support for notes encryption.
 
+* [Veracrypt](https://veracrypt.fr/) VeraCrypt is a free open source disk encryption software for Windows, macOS and Linux based on TrueCrypt.
+
 Commercial Users
 --------------------------------------
 
@@ -108,6 +110,12 @@ Commercial Users
   with integrated strong cryptography.
 
 * [TextEgg](http://www.textegg.com/) is an encrypted document editor.
+
+* [A.O.M. Audio Plugins](https://aom-factory.jp) is a collection of professional quality audio processors provided as plugins for digital audio software.
+
+* [Zivid](https://www.zivid.com) manufactures 2D/3D cameras for robotic applications and uses Botan in their SDK.
+
+* [Phonexia](https://www.phonexia.com) develops voice biometrics & speech recognition software and uses Botan in parts of their [software](https://partner.phonexia.com/support/open-source-acknowledgement/).
 
 Research Projects
 -----------------------------------
