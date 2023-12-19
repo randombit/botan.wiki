@@ -2,12 +2,29 @@
 CMake
 --------
 
-https://raw.githubusercontent.com/randombit/rnp/master/cmake/Modules/FindBotan2.cmake has a cmake script for detecting Botan version and features
+### Use an installed Botan
+
+Starting with version 3.3.0 Botan includes `botan-config.cmake` module to discover the installed library binaries and headers.
+More information is available in the *Building The Library* chapter of the handbook.
+
+For older Botan versions you could use one of the following find modules:
+
+- https://raw.githubusercontent.com/randombit/rnp/master/cmake/Modules/FindBotan2.cmake has a cmake script for detecting Botan version and features
+- https://github.com/keepassxreboot/keepassxc/blob/develop/cmake/FindBotan.cmake
+
+### Use CMake to download and build Botan
+
+There is no official support for downloading and building Botan with CMake.
+
+You could use one of the following CMake scripts instead:
+
+- https://github.com/Tectu/botan-cmake
+- https://gitlab.com/44100Hz/cmake-for-botan
 
 Conan
 -------
 
-Botan is [available in conan-center](https://bintray.com/conan/conan-center/botan%3A_) and can be integrated as a conan dependency via `botan/x.y.z`. The associated recipe is maintained in [conan-center-index](https://github.com/conan-io/conan-center-index/tree/master/recipes/botan/all).
+Botan is [available in conan-center](https://conan.io/center/recipes/botan) and can be integrated as a Conan dependency via `botan/x.y.z`. The associated recipe is maintained in [conan-center-index](https://github.com/conan-io/conan-center-index/tree/master/recipes/botan/all).
 
 Visual Studio
 --------------
