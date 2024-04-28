@@ -5,7 +5,7 @@ CMake
 ### Use an installed Botan
 
 Starting with version 3.3.0 Botan includes `botan-config.cmake` module to discover the installed library binaries and headers.
-More information is available in the *Building The Library* chapter of the handbook.
+More information is available in the [*Building The Library*](https://botan.randombit.net/handbook/building.html#cmake) chapter of the handbook.
 
 For older Botan versions you could use one of the following find modules:
 
