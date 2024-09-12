@@ -13,6 +13,7 @@ Though Botan is written in C++ it is possible to use it from some other language
 ### Experimental/Work In Progress
 * [Java](https://github.com/yaziza/botanj)
 * [OCaml](https://github.com/randombit/botan-ocaml)
+* [Lua](https://docs.emilua.org/botan/1.0/ref/botan.html)
 
 ### Abandoned?
 * [Adobe AIR](https://github.com/vpmedia/botan-crypto-ane)
