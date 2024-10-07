@@ -2,12 +2,12 @@ Though Botan is written in C++ it is possible to use it from some other language
 
 ### Ready To Use
 
-* C89 - Available out of the box in the header `ffi.h`. This C interface is also intended to be the preferred way of binding Botan to other languages, as it communicates exclusively through function calls operating on opaque structs, and without transferring ownership of memory. This makes it easy to call using ctypes-style FFI libraries.
+* C89 - Available out of the box in the header `ffi.h`. This C interface is also intended to be the preferred way of binding Botan to other languages, as it communicates exclusively through function calls operating on opaque structs, and without transferring ownership of memory. This makes it easy to call using `ctypes`-style FFI libraries.
 * [D](https://github.com/etcimon/botan)
 * Python - Included in the distribution.
 * [Ruby](https://github.com/riboseinc/ruby-botan)
 * [Rust](https://crates.io/crates/botan)
-* [Haskell](http://hackage.haskell.org/package/Z-Botan)
+* [Haskell](https://github.com/haskell-cryptography/botan)
 * [Odin](https://github.com/odin-lang/Odin/tree/master/vendor/botan)
 
 ### Experimental/Work In Progress
@@ -17,6 +17,7 @@ Though Botan is written in C++ it is possible to use it from some other language
 
 ### Abandoned?
 * [Adobe AIR](https://github.com/vpmedia/botan-crypto-ane)
+* [Haskell](http://hackage.haskell.org/package/Z-Botan)
 * [PHP](https://github.com/kisscool-fr/php_botan)
 * [Perl](https://github.com/randombit/botan/tree/9474deacd67433908dec38a409892a334aab679d/src/contrib/perl-xs)
 * [Node.js](https://github.com/justinfreitag/node-botan)
