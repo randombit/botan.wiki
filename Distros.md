@@ -24,4 +24,4 @@
 ### Repology Status
 
 
-[![Packaging status](https://repology.org/badge/vertical-allrepos/botan.svg)](https://repology.org/project/botan/versions)
+[![Packaging status](https://repology.org/badge/vertical-allrepos/botan.svg?minversion=3.5.0)](https://repology.org/project/botan/versions)
