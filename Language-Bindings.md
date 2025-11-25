@@ -3,7 +3,6 @@ Though Botan is written in C++ it is possible to use it from some other language
 ### Ready To Use
 
 * C89 - Available out of the box in the header `ffi.h`. This C interface is also intended to be the preferred way of binding Botan to other languages, as it communicates exclusively through function calls operating on opaque structs, and without transferring ownership of memory. This makes it easy to call using `ctypes`-style FFI libraries.
-* [D](https://github.com/etcimon/botan)
 * Python - Included in the distribution.
 * [Ruby](https://github.com/riboseinc/ruby-botan)
 * [Rust](https://crates.io/crates/botan)
@@ -25,3 +24,7 @@ Though Botan is written in C++ it is possible to use it from some other language
 * Chicken Scheme
 * Swift
 * Dart
+
+### Translations
+
+* There is a translation of Botan into [D](https://github.com/etcimon/botan) which has not been reviewed by Botan's developers but may be of interest to D programmers
