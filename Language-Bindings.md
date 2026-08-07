@@ -9,20 +9,14 @@ Though Botan is written in C++ it is possible to use it from some other language
 * [Haskell](https://github.com/haskell-cryptography/botan)
 
 ### Experimental/Work In Progress
+* [Janet](https://github.com/tttuuu888/janet-botan)
 * [Java](https://github.com/yaziza/botanj)
 * [OCaml](https://github.com/randombit/botan-ocaml)
 * [Lua](https://docs.emilua.org/botan/1.0/ref/botan.html)
 
-### Abandoned?
-* [Adobe AIR](https://github.com/vpmedia/botan-crypto-ane)
-* [PHP](https://github.com/kisscool-fr/php_botan)
-* [Perl](https://github.com/randombit/botan/tree/9474deacd67433908dec38a409892a334aab679d/src/contrib/perl-xs)
-* [Node.js](https://github.com/justinfreitag/node-botan)
-
 ### Wanted
 * Chicken Scheme
 * Swift
-* Dart
 
 ### Translations
 
